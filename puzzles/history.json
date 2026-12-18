@@ -351,6 +351,28 @@
         "THANKFUL",
         "VALLEY"
       ]
+    },
+    "2026-W52": {
+      "week_start": "2026-12-21",
+      "archive": "archive/2026-W52.json",
+      "sudoku_hash": "a804526cbe8b2118d0421d14eb6ed19eb9aadd4395c94f6ec4a7f75e1e2979f0",
+      "wordsearch_hash": "2e1576dc1eab68f383db5588e682b2fa8ba4874b782c23a8ccaf80c7728b08c2",
+      "wordsearch_words": [
+        "BARREDOWL",
+        "BOOBOOK",
+        "CLOUD",
+        "CROW",
+        "DAISY",
+        "EDGE",
+        "FIRST",
+        "FISHING",
+        "MONUMENT",
+        "PONY",
+        "POTLUCK",
+        "RUBY",
+        "STUDENT",
+        "SUNRISE"
+      ]
     }
   },
   "sudoku_hashes": [
@@ -370,7 +392,8 @@
     "375101200583cd9ccf74db7057354de301e994fc66e43a304bed3f2958d83e78",
     "58fe0b25b30123acd8a0c623ccb2dcf58ee9f9f17992fb6b57c8cb159ccd4727",
     "b32f1db205b1064bd46a13f01e0b2bd3b46f709816a000ef53caf070344f6c20",
-    "eb5134ada2f14af48c842b68dc0bb3b72322c48d5a661c73f94332f7e875a4d9"
+    "eb5134ada2f14af48c842b68dc0bb3b72322c48d5a661c73f94332f7e875a4d9",
+    "a804526cbe8b2118d0421d14eb6ed19eb9aadd4395c94f6ec4a7f75e1e2979f0"
   ],
   "wordsearch_hashes": [
     "403405c0a13fd0ec847f57e1a1c267696a8bea4f5fc6a12f782c6379a0396ae0",
@@ -388,6 +411,7 @@
     "7633093b38486d47d2f4a9380bfe3de3983b9bd6db85d17fb47915eaef0e7f73",
     "e8637529f55ca794c693b5fdabc2118a1b588a48a81a46d85e6c0c0c07d280e5",
     "0cb8ec8023445eeb0853830ed56ea13284656f2c53e2133d9cb8ef9f86ec4de1",
-    "5ebdbbf4f24d86313077b00e58a6c8b7c785927f6ffb4eb460f017ad50df2d22"
+    "5ebdbbf4f24d86313077b00e58a6c8b7c785927f6ffb4eb460f017ad50df2d22",
+    "2e1576dc1eab68f383db5588e682b2fa8ba4874b782c23a8ccaf80c7728b08c2"
   ]
 }
